@@ -1,0 +1,20 @@
+{
+  "43612": {
+    "iga": "43612",
+    "user_id": "emp-001",
+    "name": "Kunal Raghav",
+    "email": "rahul.sharma@company.com",
+    "band": "B3",
+    "location": "Bangalore",
+    "department": "Engineering"
+  },
+  "43613": {
+    "iga": "43613",
+    "user_id": "emp-002",
+    "name": "Anita Verma",
+    "email": "anita.verma@company.com",
+    "band": "B2",
+    "location": "Mumbai",
+    "department": "Finance"
+  }
+}

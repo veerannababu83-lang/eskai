@@ -1,0 +1,240 @@
+[
+  {
+    "Relationship": "Self",
+    "isMultiple": false,
+    "Affidavit": false,
+    "Relationship Proof": true,
+    "Photo": true
+  },
+  {
+    "Relationship": "Father",
+    "isMultiple": false,
+    "Affidavit": false,
+    "Relationship Proof": true,
+    "Photo": true
+  },
+  {
+    "Relationship": "Mother",
+    "isMultiple": false,
+    "Affidavit": false,
+    "Relationship Proof": true,
+    "Photo": true
+  },
+  {
+    "Relationship": "Sister",
+    "isMultiple": true,
+    "Affidavit": false,
+    "Relationship Proof": true,
+    "Photo": true
+  },
+  {
+    "Relationship": "Brother",
+    "isMultiple": true,
+    "Affidavit": false,
+    "Relationship Proof": true,
+    "Photo": true
+  },
+  {
+    "Relationship": "Son",
+    "isMultiple": true,
+    "Affidavit": false,
+    "Relationship Proof": true,
+    "Photo": true
+  },
+  {
+    "Relationship": "Daughter",
+    "isMultiple": true,
+    "Affidavit": false,
+    "Relationship Proof": true,
+    "Photo": true
+  },
+  {
+    "Relationship": "Spouse",
+    "isMultiple": false,
+    "Affidavit": true,
+    "Relationship Proof": true,
+    "Photo": true
+  },
+  {
+    "Relationship": "Paternal Grand Father",
+    "isMultiple": true,
+    "Affidavit": false,
+    "Relationship Proof": true,
+    "Photo": true
+  },
+  {
+    "Relationship": "Paternal Grand Mother",
+    "isMultiple": true,
+    "Affidavit": false,
+    "Relationship Proof": true,
+    "Photo": true
+  },
+  {
+    "Relationship": "Maternal Grand Father",
+    "isMultiple": true,
+    "Affidavit": false,
+    "Relationship Proof": true,
+    "Photo": true
+  },
+  {
+    "Relationship": "Maternal Grand Mother",
+    "isMultiple": true,
+    "Affidavit": false,
+    "Relationship Proof": true,
+    "Photo": true
+  },
+  {
+    "Relationship": "Father In Law",
+    "isMultiple": false,
+    "Affidavit": true,
+    "Relationship Proof": true,
+    "Photo": true
+  },
+  {
+    "Relationship": "Mother In Law",
+    "isMultiple": false,
+    "Affidavit": true,
+    "Relationship Proof": true,
+    "Photo": true
+  },
+  {
+    "Relationship": "Son In Law",
+    "isMultiple": true,
+    "Affidavit": true,
+    "Relationship Proof": true,
+    "Photo": true
+  },
+  {
+    "Relationship": "Daughter In Law",
+    "isMultiple": true,
+    "Affidavit": true,
+    "Relationship Proof": true,
+    "Photo": true
+  },
+  {
+    "Relationship": "Adoptive Father",
+    "isMultiple": false,
+    "Affidavit": false,
+    "Relationship Proof": true,
+    "Photo": true
+  },
+  {
+    "Relationship": "Adoptive Mother",
+    "isMultiple": false,
+    "Affidavit": false,
+    "Relationship Proof": true,
+    "Photo": true
+  },
+  {
+    "Relationship": "Adopted Son",
+    "isMultiple": true,
+    "Affidavit": false,
+    "Relationship Proof": true,
+    "Photo": true
+  },
+  {
+    "Relationship": "Adopted Daughter",
+    "isMultiple": true,
+    "Affidavit": false,
+    "Relationship Proof": true,
+    "Photo": true
+  },
+  {
+    "Relationship": "Adoptive Brother",
+    "isMultiple": true,
+    "Affidavit": false,
+    "Relationship Proof": true,
+    "Photo": true
+  },
+  {
+    "Relationship": "Adoptive Sister",
+    "isMultiple": true,
+    "Affidavit": false,
+    "Relationship Proof": true,
+    "Photo": true
+  },
+  {
+    "Relationship": "Step Brother",
+    "isMultiple": true,
+    "Affidavit": false,
+    "Relationship Proof": true,
+    "Photo": true
+  },
+  {
+    "Relationship": "Step Sister",
+    "isMultiple": true,
+    "Affidavit": true,
+    "Relationship Proof": true,
+    "Photo": true
+  },
+  {
+    "Relationship": "Step Son",
+    "isMultiple": true,
+    "Affidavit": true,
+    "Relationship Proof": true,
+    "Photo": true
+  },
+  {
+    "Relationship": "Step Daughter",
+    "isMultiple": true,
+    "Affidavit": true,
+    "Relationship Proof": true,
+    "Photo": true
+  },
+  {
+    "Relationship": "Step Father",
+    "isMultiple": false,
+    "Affidavit": true,
+    "Relationship Proof": true,
+    "Photo": true
+  },
+  {
+    "Relationship": "Step Mother",
+    "isMultiple": false,
+    "Affidavit": true,
+    "Relationship Proof": true,
+    "Photo": true
+  },
+  {
+    "Relationship": "Brother in Law",
+    "isMultiple": true,
+    "Affidavit": false,
+    "Relationship Proof": true,
+    "Photo": true
+  },
+  {
+    "Relationship": "Sister in Law",
+    "isMultiple": true,
+    "Affidavit": false,
+    "Relationship Proof": true,
+    "Photo": true
+  },
+  {
+    "Relationship": "Adoptive Grand Father",
+    "isMultiple": true,
+    "Affidavit": false,
+    "Relationship Proof": true,
+    "Photo": true
+  },
+  {
+    "Relationship": "Adoptive Grand Mother",
+    "isMultiple": true,
+    "Affidavit": false,
+    "Relationship Proof": true,
+    "Photo": true
+  },
+  {
+    "Relationship": "Nephew",
+    "isMultiple": true,
+    "Affidavit": false,
+    "Relationship Proof": true,
+    "Photo": true
+  },
+  {
+    "Relationship": "Same Sex Live in Partner",
+    "isMultiple": false,
+    "Affidavit": false,
+    "Relationship Proof": true,
+    "Photo": true
+  }
+]

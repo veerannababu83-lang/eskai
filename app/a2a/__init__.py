@@ -1,0 +1,1 @@
+"""Optional A2A gRPC server for agent-to-agent access to the HR orchestrator."""

@@ -1,0 +1,226 @@
+{
+  "balances": {
+    "emp-001": {
+      "annual": 7,
+      "sick": 0,
+      "casual": 3
+    },
+    "emp-002": {
+      "annual": 8,
+      "sick": 4,
+      "casual": 2
+    }
+  },
+  "requests": [
+    {
+      "id": "LR-0001",
+      "user_id": "emp-001",
+      "type": "annual",
+      "from_date": "2026-06-15",
+      "to_date": "2026-06-17",
+      "days": 3,
+      "status": "approved",
+      "reason": "Family vacation"
+    },
+    {
+      "id": "LR-0002",
+      "user_id": "emp-001",
+      "type": "sick",
+      "from_date": "2026-05-20",
+      "to_date": "2026-05-20",
+      "days": 1,
+      "status": "approved",
+      "reason": "Medical appointment"
+    },
+    {
+      "id": "LR-0003",
+      "user_id": "emp-001",
+      "status": "pending",
+      "type": "sick",
+      "from_date": "2026-06-11",
+      "to_date": "2026-06-11",
+      "days": 1,
+      "reason": "Fever"
+    },
+    {
+      "id": "LR-0004",
+      "user_id": "emp-001",
+      "status": "pending",
+      "type": "sick",
+      "from_date": "2026-06-19",
+      "to_date": "2026-06-19",
+      "days": 1,
+      "reason": "Fever"
+    },
+    {
+      "id": "LR-0005",
+      "user_id": "emp-001",
+      "status": "pending",
+      "type": "sick",
+      "from_date": "2026-06-19",
+      "to_date": "2026-06-19",
+      "days": 1,
+      "reason": "Fever"
+    },
+    {
+      "id": "LR-0006",
+      "user_id": "emp-001",
+      "status": "pending",
+      "type": "sick",
+      "from_date": "2026-01-26",
+      "to_date": "2026-01-26",
+      "days": 1,
+      "reason": "Fever"
+    },
+    {
+      "id": "LR-0007",
+      "user_id": "emp-001",
+      "status": "pending",
+      "type": "sick",
+      "from_date": "2026-06-19",
+      "to_date": "2026-06-19",
+      "days": 1,
+      "reason": "Fever"
+    },
+    {
+      "id": "LR-0008",
+      "user_id": "emp-001",
+      "status": "pending",
+      "type": "sick",
+      "from_date": "2026-06-08",
+      "to_date": "2026-06-08",
+      "days": 1,
+      "reason": "Fever"
+    },
+    {
+      "id": "LR-0009",
+      "user_id": "emp-001",
+      "status": "pending",
+      "type": "sick",
+      "from_date": "2026-06-08",
+      "to_date": "2026-06-08",
+      "days": 1,
+      "reason": ""
+    },
+    {
+      "id": "LR-0010",
+      "user_id": "emp-001",
+      "status": "pending",
+      "type": "sick",
+      "from_date": "2026-06-09",
+      "to_date": "2026-06-09",
+      "days": 1,
+      "reason": ""
+    },
+    {
+      "id": "LR-0011",
+      "user_id": "emp-001",
+      "status": "pending",
+      "type": "sick",
+      "from_date": "2026-06-10",
+      "to_date": "2026-06-10",
+      "days": 1,
+      "reason": ""
+    },
+    {
+      "id": "LR-0012",
+      "user_id": "emp-001",
+      "status": "pending",
+      "type": "sick",
+      "from_date": "2026-06-22",
+      "to_date": "2026-06-22",
+      "days": 1,
+      "reason": ""
+    },
+    {
+      "id": "LR-0013",
+      "user_id": "emp-001",
+      "status": "pending",
+      "type": "sick",
+      "from_date": "2026-06-11",
+      "to_date": "2026-06-11",
+      "days": 1,
+      "reason": ""
+    },
+    {
+      "id": "LR-0014",
+      "user_id": "emp-001",
+      "status": "pending",
+      "type": "sick",
+      "from_date": "2026-06-11",
+      "to_date": "2026-06-11",
+      "days": 1,
+      "reason": ""
+    },
+    {
+      "id": "LR-0015",
+      "user_id": "emp-001",
+      "status": "pending",
+      "type": "annual",
+      "from_date": "2026-06-22",
+      "to_date": "2026-06-22",
+      "days": 1,
+      "reason": "yuho"
+    },
+    {
+      "id": "LR-0016",
+      "user_id": "emp-001",
+      "status": "pending",
+      "type": "annual",
+      "from_date": "2026-06-22",
+      "to_date": "2026-06-22",
+      "days": 1,
+      "reason": "Annual leave on 22 June 2026 (pending application)"
+    },
+    {
+      "id": "LR-0017",
+      "user_id": "emp-001",
+      "status": "pending",
+      "type": "sick",
+      "from_date": "2026-06-22",
+      "to_date": "2026-06-22",
+      "days": 1,
+      "reason": "ok apply new leave"
+    },
+    {
+      "id": "LR-0018",
+      "user_id": "emp-001",
+      "status": "pending",
+      "type": "annual",
+      "from_date": "2026-06-22",
+      "to_date": "2026-06-22",
+      "days": 1,
+      "reason": "yuho"
+    },
+    {
+      "id": "LR-0019",
+      "user_id": "emp-001",
+      "status": "pending",
+      "type": "annual",
+      "from_date": "2026-06-25",
+      "to_date": "2026-06-25",
+      "days": 1,
+      "reason": "vacation"
+    },
+    {
+      "id": "LR-0020",
+      "user_id": "emp-001",
+      "status": "pending",
+      "type": "sick",
+      "from_date": "2026-06-09",
+      "to_date": "2026-06-09",
+      "days": 1,
+      "reason": "Fever"
+    },
+    {
+      "id": "LR-0021",
+      "user_id": "emp-001",
+      "status": "pending",
+      "type": "annual",
+      "from_date": "2026-06-23",
+      "to_date": "2026-06-23",
+      "days": 1,
+      "reason": "annual leave on 23 June for Kunal Raghav"
+    }
+  ]
+}

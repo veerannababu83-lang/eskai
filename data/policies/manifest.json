@@ -1,0 +1,34 @@
+{
+  "files": [
+    {
+      "filename": "POL-002-domestic-travel-policy-digital.pdf",
+      "policy_id": "POL-002",
+      "policy_title": "Domestic Travel Policy (Digital)"
+    },
+    {
+      "filename": "POL-001-group-mediclaim-insurance-policy.pdf",
+      "policy_id": "POL-001",
+      "policy_title": "Group Mediclaim Insurance Policy"
+    },
+    {
+      "filename": "POL-074-indigo-dress-code-policy.pdf",
+      "policy_id": "POL-074",
+      "policy_title": "IndiGo Dress Code Policy"
+    },
+    {
+      "filename": "POL-076-compensatory-off-policy-airport-rostered-employees.pdf",
+      "policy_id": "POL-076",
+      "policy_title": "Compensatory Off Policy (Airport Rostered Employees)"
+    },
+    {
+      "filename": "POL-055-staff-leisure-travel-policy.pdf",
+      "policy_id": "POL-055",
+      "policy_title": "Staff Leisure Travel Policy"
+    },
+    {
+      "filename": "POL-123-staff-duty-travel---upgrade-guidelines.pdf",
+      "policy_id": "POL-123",
+      "policy_title": "Staff Duty Travel - Upgrade Guidelines"
+    }
+  ]
+}

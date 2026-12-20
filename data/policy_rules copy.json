@@ -1,0 +1,22 @@
+{
+  "rules": [
+    {
+      "policy_id": "POL-001",
+      "policy_title": "Group Mediclaim Insurance Policy",
+      "document_name": "Group Mediclaim Insurance Policy.pdf'",
+      "bands": ["All"],
+      "locations": ["All"],
+      "exclude_bands": ["T1", "T2", "T3", "T4"],
+      "departments": ["All"]
+    },
+    {
+      "policy_id": "POL-002",
+      "policy_title": "Domestic Travel Policy (Digital)",
+      "document_name": "Domestic Travel Policy (Digital).pdf",
+      "bands": ["T1", "T2", "T3", "T4"],
+      "locations": ["All"],
+      "departments": ["All"]
+    }
+   
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "nominees": {
+    "emp-001": [
+      {
+        "id": "NOM-001",
+        "name": "Sunita Sharma",
+        "relationship": "Spouse",
+        "date_of_birth": "1990-05-12",
+        "passport_number": "Z1234567",
+        "status": "active"
+      },
+      {
+        "id": "NOM-002",
+        "name": "Aarav Sharma",
+        "relationship": "Child",
+        "date_of_birth": "2015-08-03",
+        "passport_number": "",
+        "status": "active"
+      }
+    ],
+    "emp-002": []
+  },
+  "limits": {
+    "max_nominees_per_employee": 6
+  }
+}

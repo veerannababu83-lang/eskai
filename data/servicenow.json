@@ -1,0 +1,24 @@
+{
+  "tickets": [
+    {
+      "id": "INC-00001",
+      "user_id": "emp-001",
+      "title": "Laptop battery draining fast",
+      "category": "IT Hardware",
+      "status": "in_progress",
+      "priority": "medium",
+      "created_at": "2026-05-28",
+      "assigned_to": "IT Support Team"
+    },
+    {
+      "id": "INC-00002",
+      "user_id": "emp-001",
+      "title": "VPN access issue from home",
+      "category": "IT Network",
+      "status": "resolved",
+      "priority": "high",
+      "created_at": "2026-05-10",
+      "assigned_to": "Network Team"
+    }
+  ]
+}

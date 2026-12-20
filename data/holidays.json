@@ -1,0 +1,40 @@
+{
+  "holidays": [
+    {
+      "date": "2026-01-26",
+      "name": "Republic Day",
+      "location": "All",
+      "type": "mandatory"
+    },
+    {
+      "date": "2026-08-15",
+      "name": "Independence Day",
+      "location": "All",
+      "type": "mandatory"
+    },
+    {
+      "date": "2026-10-02",
+      "name": "Gandhi Jayanti",
+      "location": "All",
+      "type": "mandatory"
+    },
+    {
+      "date": "2026-11-01",
+      "name": "Karnataka Rajyotsava",
+      "location": "Bangalore",
+      "type": "regional"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Christmas",
+      "location": "All",
+      "type": "mandatory"
+    },
+    {
+      "date": "2026-12-31",
+      "name": "Year End Closure",
+      "location": "All",
+      "type": "optional"
+    }
+  ]
+}

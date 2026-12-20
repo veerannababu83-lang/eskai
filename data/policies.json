@@ -1,0 +1,34 @@
+{
+  "policies": [
+    {
+      "id": "POL-001",
+      "title": "Leave Policy",
+      "summary": "Annual leave: 18 days/year. Sick leave: 10 days. Casual: 5 days. Carry forward up to 5 annual days.",
+      "category": "Time Off"
+    },
+    {
+      "id": "POL-002",
+      "title": "Work From Home Policy",
+      "summary": "Employees may WFH up to 2 days per week with manager approval. Full remote requires HR exception.",
+      "category": "Flexible Work"
+    },
+    {
+      "id": "POL-003",
+      "title": "Code of Conduct",
+      "summary": "All employees must maintain professional behavior, confidentiality, and compliance with local laws.",
+      "category": "Conduct"
+    },
+    {
+      "id": "POL-004",
+      "title": "Benefits Overview",
+      "summary": "Health insurance for employee + 3 dependents. Provident fund, gratuity, and performance bonus eligible.",
+      "category": "Benefits"
+    },
+    {
+      "id": "POL-005",
+      "title": "Expense Reimbursement",
+      "summary": "Business travel and client expenses reimbursed within 30 days. Submit via expense portal with receipts.",
+      "category": "Finance"
+    }
+  ]
+}
